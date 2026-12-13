@@ -1,6 +1,8 @@
 from flask import Flask
 from flask_login import LoginManager
-from flask_mongoengine import MongoEngine
+import sys, os as _os
+sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from mongo_compat import MongoEngine
 from flask_mail import Mail
 from dotenv import load_dotenv
 import os
