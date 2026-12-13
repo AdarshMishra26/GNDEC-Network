@@ -5,7 +5,7 @@ from flask_login import (
 )
 from werkzeug.security import generate_password_hash, check_password_hash
 from datetime import datetime
-from flask_mongoengine import MongoEngine
+from mongo_compat import MongoEngine
 from dotenv import load_dotenv
 import os
 from werkzeug.utils import secure_filename
